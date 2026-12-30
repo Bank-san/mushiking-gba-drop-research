@@ -1,0 +1,9 @@
+group,card_count,weight_a,weight_b,weight_c,weight_d_unverified
+bug100,9,873,828,783,549
+bug120,9,873,828,783,549
+bug140,6,582,552,522,366
+bug160,6,96,288,480,1440
+bug180,6,36,108,180,540
+bug200,6,6,18,30,90
+normal_move,36,3514,3318,3132,2196
+ultimate_move,10,20,60,90,270

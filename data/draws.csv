@@ -1,0 +1,1 @@
+record_id,session_id,sample_class,rom_sha256,emulator_build,game_date,game_mode,place_label,opponent_label,game_frame,reset_id,input_recipe_id,coin_before,coin_after,coin_edit,date_edit,draw_id,group,draw_outcome,reward_path,rng_tag,notes
